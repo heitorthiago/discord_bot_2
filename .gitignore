@@ -6,3 +6,16 @@ venv/
 .aider/
 .aider.*
 .aider.*.*
+CACHED
+[internal]
+[
+=
+tmp/
+
+naming
+reading
+resolve
+resolving
+unpacking
+transferring
+

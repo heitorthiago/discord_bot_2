@@ -1,12 +1,13 @@
-version: '3.8'
-
-
 services:
   bot:
     build: .
-    environment:
-    - PYTHONUNBUFFERED=1
+    container_name: discord_bot
+    restart: unless-stopped
+    init: true   # recolhe processos zumbis do Chromium
     env_file:
       - .env
+    environment:
+      - PYTHONUNBUFFERED=1
     volumes:
-      - .:/app
+      - ./tmp:/tmp:Z
+      - ./data:/app/data:Z   # :Z é necessário com SELinux (Fedora)

@@ -1,0 +1,8 @@
+{
+  "name": "twitter-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "puppeteer-core": "24.43.1"
+  }
+}
